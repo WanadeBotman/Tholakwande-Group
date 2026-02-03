@@ -1,0 +1,774 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Tholakwande Group for engineering services. Located in Steeledale, Johannesburg. Call 067 989 2444 or WhatsApp 060 694 4993 for immediate assistance.">
+  <meta name="keywords" content="contact tholakwande, engineering contact, johannesburg engineering, steeledale, quote request">
+  
+  <!-- Open Graph Meta Tags -->
+  <meta property="og:title" content="Contact Us - Tholakwande Group">
+  <meta property="og:description" content="Get in touch with Tholakwande Group for all your engineering needs. Available 24/7 for support.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.tholakwande.co.za/contact.html">
+  
+  <title>Contact Us | THOLAKWANDE GROUP - Get In Touch</title>
+  
+  <!-- Preconnect -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  
+  <!-- Creative Font Pairing: Bold Display + Elegant Body -->
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous">
+  
+  <!-- Favicons -->
+  <link rel="icon" type="image/svg+xml" href="favicons/favicon.svg">
+  <link rel="icon" type="image/png" sizes="96x96" href="favicons/favicon-96x96.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="favicons/apple-touch-icon.png">
+  <link rel="manifest" href="favicons/site.webmanifest">
+  
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+  
+  <style>
+    /* ============================================
+       CREATIVE CONTACT PAGE - STREAMLINED & BOLD
+       ============================================ */
+    
+    :root {
+      --primary-red: #D32F2F;
+      --dark-bg: #1a1a1a;
+      --light-text: #ffffff;
+      --gray-text: #a0a0a0;
+      --accent-yellow: #ffd600;
+    }
+    
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    /* Navigation adjustments for dark background */
+    nav {
+      position: relative;
+      z-index: 1000;
+      background: rgba(26, 26, 26, 0.95);
+      backdrop-filter: blur(10px);
+    }
+    
+    .contact-hero {
+      min-height: 100vh;
+      background: linear-gradient(135deg, #0f0f0f 0%, #1a1a1a 50%, #0a0a0a 100%);
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+    }
+    
+    /* Animated background pattern */
+    .contact-hero::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background-image: 
+        repeating-linear-gradient(45deg, transparent, transparent 50px, rgba(211, 47, 47, 0.03) 50px, rgba(211, 47, 47, 0.03) 51px);
+      animation: slide 20s linear infinite;
+    }
+    
+    @keyframes slide {
+      0% { transform: translate(0, 0); }
+      100% { transform: translate(50px, 50px); }
+    }
+    
+    /* Floating geometric shapes */
+    .geo-shape {
+      position: absolute;
+      border: 2px solid rgba(211, 47, 47, 0.2);
+      animation: float 15s ease-in-out infinite;
+    }
+    
+    .geo-shape:nth-child(1) {
+      width: 100px;
+      height: 100px;
+      top: 10%;
+      left: 5%;
+      animation-delay: 0s;
+    }
+    
+    .geo-shape:nth-child(2) {
+      width: 60px;
+      height: 60px;
+      top: 60%;
+      right: 10%;
+      animation-delay: 3s;
+      border-radius: 50%;
+    }
+    
+    .geo-shape:nth-child(3) {
+      width: 80px;
+      height: 80px;
+      bottom: 15%;
+      left: 15%;
+      animation-delay: 6s;
+      transform: rotate(45deg);
+    }
+    
+    @keyframes float {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-30px) rotate(180deg); }
+    }
+    
+    .contact-container {
+      max-width: 900px;
+      width: 100%;
+      position: relative;
+      z-index: 10;
+    }
+    
+    /* Hero Title */
+    .contact-title {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(3rem, 10vw, 8rem);
+      color: var(--light-text);
+      text-align: center;
+      letter-spacing: 0.05em;
+      margin-bottom: 1rem;
+      line-height: 0.9;
+      animation: fadeInUp 1s ease-out;
+    }
+    
+    .contact-title .highlight {
+      color: var(--primary-red);
+      display: block;
+      font-size: clamp(4rem, 12vw, 10rem);
+    }
+    
+    .contact-subtitle {
+      font-family: 'Work Sans', sans-serif;
+      font-size: clamp(1rem, 2vw, 1.3rem);
+      color: var(--gray-text);
+      text-align: center;
+      margin-bottom: 4rem;
+      font-weight: 400;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      animation: fadeInUp 1s ease-out 0.2s backwards;
+    }
+    
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    
+    /* Quick Contact Cards */
+    .quick-contact {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+      margin-bottom: 4rem;
+      animation: fadeInUp 1s ease-out 0.4s backwards;
+    }
+    
+    .contact-card {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 20px;
+      padding: 2rem;
+      text-align: center;
+      transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      backdrop-filter: blur(10px);
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .contact-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(211, 47, 47, 0.1), transparent);
+      transition: left 0.5s;
+    }
+    
+    .contact-card:hover::before {
+      left: 100%;
+    }
+    
+    .contact-card:hover {
+      background: rgba(211, 47, 47, 0.1);
+      border-color: var(--primary-red);
+      transform: translateY(-10px);
+    }
+    
+    .contact-card i {
+      font-size: 2.5rem;
+      color: var(--primary-red);
+      margin-bottom: 1rem;
+      display: inline-block;
+      transition: transform 0.3s;
+    }
+    
+    .contact-card:hover i {
+      transform: scale(1.2) rotate(10deg);
+    }
+    
+    .contact-card h3 {
+      font-family: 'Work Sans', sans-serif;
+      font-size: 0.9rem;
+      color: var(--gray-text);
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      margin-bottom: 0.8rem;
+      font-weight: 500;
+    }
+    
+    .contact-card a {
+      font-family: 'Work Sans', sans-serif;
+      font-size: 1.1rem;
+      color: var(--light-text);
+      text-decoration: none;
+      font-weight: 600;
+      transition: color 0.3s;
+      display: block;
+    }
+    
+    .contact-card a:hover {
+      color: var(--primary-red);
+    }
+    
+    /* Simplified Form */
+    .contact-form-wrapper {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 30px;
+      padding: 3rem;
+      backdrop-filter: blur(20px);
+      animation: fadeInUp 1s ease-out 0.6s backwards;
+      position: relative;
+    }
+    
+    .form-title {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 2.5rem;
+      color: var(--light-text);
+      margin-bottom: 0.5rem;
+      letter-spacing: 0.05em;
+    }
+    
+    .form-description {
+      font-family: 'Work Sans', sans-serif;
+      color: var(--gray-text);
+      margin-bottom: 2.5rem;
+      font-size: 1rem;
+      line-height: 1.6;
+    }
+    
+    .form-grid {
+      display: grid;
+      gap: 1.5rem;
+      margin-bottom: 2rem;
+    }
+    
+    .form-grid.two-col {
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    }
+    
+    .input-group {
+      position: relative;
+    }
+    
+    .input-group label {
+      font-family: 'Work Sans', sans-serif;
+      font-size: 0.85rem;
+      color: var(--gray-text);
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      margin-bottom: 0.5rem;
+      display: block;
+      font-weight: 500;
+    }
+    
+    .input-group input,
+    .input-group select,
+    .input-group textarea {
+      width: 100%;
+      background: rgba(255, 255, 255, 0.05);
+      border: 2px solid rgba(255, 255, 255, 0.1);
+      border-radius: 12px;
+      padding: 1rem 1.2rem;
+      font-family: 'Work Sans', sans-serif;
+      font-size: 1rem;
+      color: var(--light-text);
+      transition: all 0.3s;
+      outline: none;
+    }
+    
+    .input-group input::placeholder,
+    .input-group textarea::placeholder {
+      color: rgba(255, 255, 255, 0.3);
+    }
+    
+    .input-group input:focus,
+    .input-group select:focus,
+    .input-group textarea:focus {
+      background: rgba(255, 255, 255, 0.08);
+      border-color: var(--primary-red);
+      box-shadow: 0 0 0 4px rgba(211, 47, 47, 0.1);
+    }
+    
+    .input-group select {
+      cursor: pointer;
+      appearance: none;
+      background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ffffff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e");
+      background-repeat: no-repeat;
+      background-position: right 1rem center;
+      background-size: 1.2em;
+      padding-right: 2.5rem;
+    }
+    
+    .input-group select option {
+      background: var(--dark-bg);
+      color: var(--light-text);
+    }
+    
+    .input-group textarea {
+      resize: vertical;
+      min-height: 140px;
+      font-family: 'Work Sans', sans-serif;
+      line-height: 1.6;
+    }
+    
+    .required {
+      color: var(--primary-red);
+    }
+    
+    /* Action Buttons */
+    .form-actions {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+    
+    .btn {
+      flex: 1;
+      min-width: 200px;
+      padding: 1.2rem 2rem;
+      border: none;
+      border-radius: 50px;
+      font-family: 'Work Sans', sans-serif;
+      font-size: 1rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      cursor: pointer;
+      transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.8rem;
+      text-decoration: none;
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .btn::before {
+      content: '';
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 0;
+      height: 0;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.2);
+      transform: translate(-50%, -50%);
+      transition: width 0.6s, height 0.6s;
+    }
+    
+    .btn:hover::before {
+      width: 300px;
+      height: 300px;
+    }
+    
+    .btn-primary {
+      background: var(--primary-red);
+      color: var(--light-text);
+      box-shadow: 0 10px 30px rgba(211, 47, 47, 0.3);
+    }
+    
+    .btn-primary:hover {
+      background: #b71c1c;
+      transform: translateY(-3px);
+      box-shadow: 0 15px 40px rgba(211, 47, 47, 0.4);
+    }
+    
+    .btn-secondary {
+      background: #25D366;
+      color: var(--light-text);
+      box-shadow: 0 10px 30px rgba(37, 211, 102, 0.3);
+    }
+    
+    .btn-secondary:hover {
+      background: #128C7E;
+      transform: translateY(-3px);
+      box-shadow: 0 15px 40px rgba(37, 211, 102, 0.4);
+    }
+    
+    .btn i {
+      position: relative;
+      z-index: 1;
+    }
+    
+    .btn span {
+      position: relative;
+      z-index: 1;
+    }
+    
+    /* Info Note */
+    .info-note {
+      margin-top: 2rem;
+      padding: 1.5rem;
+      background: rgba(255, 214, 0, 0.1);
+      border-left: 4px solid var(--accent-yellow);
+      border-radius: 8px;
+      display: flex;
+      align-items: flex-start;
+      gap: 1rem;
+    }
+    
+    .info-note i {
+      color: var(--accent-yellow);
+      font-size: 1.3rem;
+      margin-top: 2px;
+    }
+    
+    .info-note p {
+      font-family: 'Work Sans', sans-serif;
+      color: var(--gray-text);
+      font-size: 0.9rem;
+      line-height: 1.6;
+      margin: 0;
+    }
+    
+    /* Location & Hours Section */
+    .location-info {
+      margin-top: 4rem;
+      padding-top: 3rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+      animation: fadeInUp 1s ease-out 0.8s backwards;
+    }
+    
+    .info-block h4 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 1.5rem;
+      color: var(--light-text);
+      margin-bottom: 1rem;
+      letter-spacing: 0.05em;
+    }
+    
+    .info-block p,
+    .info-block address {
+      font-family: 'Work Sans', sans-serif;
+      color: var(--gray-text);
+      line-height: 1.8;
+      font-style: normal;
+      font-size: 0.95rem;
+    }
+    
+    .info-block a {
+      color: var(--gray-text);
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+    
+    .info-block a:hover {
+      color: var(--primary-red);
+    }
+    
+    /* Responsive */
+    @media (max-width: 768px) {
+      .contact-hero {
+        padding: 1.5rem;
+      }
+      
+      .contact-form-wrapper {
+        padding: 2rem 1.5rem;
+      }
+      
+      /* Hide quick contact cards on mobile */
+      .quick-contact {
+        display: none;
+      }
+      
+      .form-actions {
+        flex-direction: column;
+      }
+      
+      .btn {
+        width: 100%;
+        min-width: auto;
+      }
+      
+      .form-grid.two-col {
+        grid-template-columns: 1fr;
+      }
+      
+      .location-info {
+        grid-template-columns: 1fr;
+      }
+    }
+    
+    /* Accessibility */
+    @media (prefers-reduced-motion: reduce) {
+      * {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+    
+    /* Hide honeypot */
+    input[name="_honey"] {
+      display: none !important;
+    }
+  </style>
+</head>
+<body class="home">
+  <!-- Skip to main content -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Search Overlay -->
+  <div id="searchOverlay" class="search-overlay" role="dialog" aria-modal="true" aria-labelledby="search-title">
+    <div class="search-container">
+      <button id="closeSearch" class="close-search" aria-label="Close search">
+        <i class="fas fa-times" aria-hidden="true"></i>
+      </button>
+      <h2 id="search-title" class="sr-only">Search Website</h2>
+      <form role="search" class="search-form" onsubmit="return false;">
+        <label for="searchInput" class="sr-only">Search</label>
+        <input type="search" id="searchInput" class="search-input" placeholder="Search our website..." aria-label="Search">
+        <button type="submit" class="search-button" aria-label="Submit search">
+          <i class="fas fa-search" aria-hidden="true"></i>
+        </button>
+      </form>
+      <div id="searchResults" class="search-results" role="region" aria-live="polite"></div>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <nav role="navigation" aria-label="Main navigation">
+    <div class="nav-container">
+      <a href="index.html" class="logo" aria-label="Tholakwande Group Homepage">
+        <span>THOLAKWANDE <span class="logo-highlight">GROUP</span></span>
+      </a>
+      <button class="hamburger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul id="nav-menu" class="nav-links" role="menubar">
+        <li role="none"><a href="index.html" role="menuitem">Home</a></li>
+        <li role="none"><a href="about.html" role="menuitem">About</a></li>
+        <li role="none"><a href="service.html" role="menuitem">Services</a></li>
+        <li role="none"><a href="contact.html" role="menuitem" aria-current="page" class="active">Contact</a></li>
+        <li role="none">
+          <button id="searchToggle" class="search-toggle" aria-label="Open search">
+            <i class="fas fa-search" aria-hidden="true"></i>
+          </button>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Back to Top Button -->
+  <button id="backToTopBtn" class="back-to-top" aria-label="Back to top" title="Back to Top">
+    <i class="fas fa-arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <!-- Main Content -->
+  <main id="main-content">
+  <!-- Contact Hero Section -->
+  <section class="contact-hero">
+    <!-- Floating geometric shapes -->
+    <div class="geo-shape"></div>
+    <div class="geo-shape"></div>
+    <div class="geo-shape"></div>
+    
+    <div class="contact-container">
+      <!-- Hero Title -->
+      <h1 class="contact-title">
+        LET'S <span class="highlight">TALK</span>
+      </h1>
+      <p class="contact-subtitle">Ready to bring your project to life?</p>
+      
+      <!-- Quick Contact Methods -->
+      <div class="quick-contact">
+        <div class="contact-card">
+          <i class="fas fa-phone"></i>
+          <h3>Call Us</h3>
+          <a href="tel:+27679892444">067 989 2444</a>
+        </div>
+        
+        <div class="contact-card">
+          <i class="fab fa-whatsapp"></i>
+          <h3>WhatsApp</h3>
+          <a href="https://wa.me/27606944993" target="_blank" rel="noopener noreferrer">060 694 4993</a>
+        </div>
+        
+        <div class="contact-card">
+          <i class="fas fa-envelope"></i>
+          <h3>Email Us</h3>
+          <a href="mailto:tholakwande@gmail.com">tholakwande@gmail.com</a>
+        </div>
+      </div>
+      
+      <!-- Streamlined Form -->
+      <div class="contact-form-wrapper">
+        <h2 class="form-title">Send a Message</h2>
+        <p class="form-description">Tell us about your project and we'll get back to you within 24 hours.</p>
+        
+        <form action="https://formsubmit.co/tholakwande@gmail.com" method="POST" id="contactForm">
+          <!-- FormSubmit Configuration -->
+          <input type="hidden" name="_subject" value="New Contact Form Submission from Tholakwande Website">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_template" value="box">
+          <input type="hidden" name="_next" value="https://www.tholakwande.co.za/thank_you.html">
+          <input type="text" name="_honey" style="display:none">
+          
+          <div class="form-grid two-col">
+            <div class="input-group">
+              <label for="name">Name <span class="required">*</span></label>
+              <input type="text" 
+                     id="name" 
+                     name="name" 
+                     placeholder="Your Full Name" 
+                     required
+                     minlength="2"
+                     maxlength="100">
+            </div>
+            
+            <div class="input-group">
+              <label for="email">Email <span class="required">*</span></label>
+              <input type="email" 
+                     id="email" 
+                     name="email" 
+                     placeholder="email@example.com" 
+                     required
+                     maxlength="100">
+            </div>
+          </div>
+          
+          <div class="form-grid two-col">
+            <div class="input-group">
+              <label for="phone">Phone</label>
+              <input type="tel" 
+                     id="phone" 
+                     name="phone" 
+                     placeholder="+27 XX XXX XXXX"
+                     pattern="[0-9+\s\-()]+"
+                     maxlength="20">
+            </div>
+            
+            <div class="input-group">
+              <label for="service">Service Type</label>
+              <select id="service" name="service">
+                <option value="General Inquiry">General Inquiry</option>
+                <option value="Mechanical Design">Mechanical Design</option>
+                <option value="Manufacturing">Manufacturing</option>
+                <option value="Maintenance">Maintenance</option>
+                <option value="Electrical Services">Electrical Services</option>
+                <option value="Construction">Construction</option>
+                <option value="Quote Request">Quote Request</option>
+              </select>
+            </div>
+          </div>
+          
+          <div class="form-grid">
+            <div class="input-group">
+              <label for="message">Project Details <span class="required">*</span></label>
+              <textarea id="message" 
+                        name="message" 
+                        placeholder="Describe your project, requirements, timeline..." 
+                        required
+                        minlength="10"
+                        maxlength="1000"></textarea>
+            </div>
+          </div>
+          
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">
+              <i class="fas fa-paper-plane"></i>
+              <span>Send Message</span>
+            </button>
+            <a href="https://wa.me/27606944993?text=Hi%2C%20I%27d%20like%20to%20inquire%20about%20your%20engineering%20services" 
+               class="btn btn-secondary" 
+               target="_blank" 
+               rel="noopener noreferrer">
+              <i class="fab fa-whatsapp"></i>
+              <span>Chat on WhatsApp</span>
+            </a>
+          </div>
+          
+          <div class="info-note">
+            <i class="fas fa-clock"></i>
+            <p><strong>Response Time:</strong> We typically respond within 24 hours. For urgent matters, call or WhatsApp us directly.</p>
+          </div>
+        </form>
+        
+        <!-- Location & Hours -->
+        <div class="location-info">
+          <div class="info-block">
+            <h4>Location</h4>
+            <address>
+              Supreme Industrial Park<br>
+              Cnr Heidelberg & Southern<br>
+              Kliprivierberg Rd, Steeledale<br>
+              Johannesburg, 2197
+            </address>
+          </div>
+          
+          <div class="info-block">
+            <h4>Business Hours</h4>
+            <p>
+              Mon - Fri: 7:00 AM - 6:00 PM<br>
+              Saturday: 8:00 AM - 2:00 PM<br>
+              Sunday: Emergency Only
+            </p>
+          </div>
+        </div>
+      </div>
+      
+    </div>
+  </section>
+  </main>
+
+    <!--Footer-->
+  <footer class="footer" role="contentinfo">
+    <div class="footer-content">
+      <div class="footer-bottom" style="text-align: center;">
+        <p>&copy; <span id="currentYear">2026</span> Tholakwande Group (Pty) Ltd. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
